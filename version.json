@@ -1,17 +1,17 @@
 {
   "android": {
-    "versionCode": 57,
-    "versionName": "4.2.7",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.2.7/ZhongnanGuanjia-android-4.2.7.apk",
-    "sha256": "6b8c576a78c56c48d7a35fcc3c3e3cc1fa6c6ab97d574cc1e0531480cd1df313",
-    "notes": "1. 修复定时打卡到点完全不执行：兜底任务与后台守护两条通道此前被去重逻辑误杀\n2. 去重改为按「设定时间点槽位」，三条通道共享，不再误杀补跑\n3. 新增「打开 App 自动补跑」（3 小时内错过的时间点）\n4. Android 13+ 精确闹钟自动授予（USE_EXACT_ALARM）\n5. 后台守护默认开启，诊断卡片新增六项通道状态与 24 小时无记录告警\n6. 电脑版维持 4.1.2",
+    "versionCode": 58,
+    "versionName": "4.2.8",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.2.8/ZhongnanGuanjia-android-4.2.8.apk",
+    "sha256": "bc508cebab25bfba56c9b5ff19ade4f89225e9cd0bd29308fdb2aad3a3601e86",
+    "notes": "1. 修复「诊断有执行记录但实际没打卡」：默认时间点 07:30 落在学校打卡时段 20:00-23:30 之外\n2. 诊断卡片显示可打卡时段，时段外的时间点会告警\n3. 新增「对齐时段」按钮，一键把时间点改到时段内\n4. 添加时间点时不在时段内立即警告\n5. 执行结果单独标出「未真正打卡」的账号并附原因\n6. 账号卡片显示失败具体原因\n7. 电脑版维持 4.1.2",
     "force": false
   },
   "windows": {
     "version": "4.1.2",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.2.7/ZhongnanGuanjia-windows-4.1.2.exe",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.2.8/ZhongnanGuanjia-windows-4.1.2.exe",
     "sha256": "8c8499301f66bba6f4206ab46fb6f95f6c41bd613adaeefe4c0f5a3267e6df65",
-    "notes": "1. 修复定时打卡到点完全不执行：兜底任务与后台守护两条通道此前被去重逻辑误杀\n2. 去重改为按「设定时间点槽位」，三条通道共享，不再误杀补跑\n3. 新增「打开 App 自动补跑」（3 小时内错过的时间点）\n4. Android 13+ 精确闹钟自动授予（USE_EXACT_ALARM）\n5. 后台守护默认开启，诊断卡片新增六项通道状态与 24 小时无记录告警\n6. 电脑版维持 4.1.2",
+    "notes": "1. 修复「诊断有执行记录但实际没打卡」：默认时间点 07:30 落在学校打卡时段 20:00-23:30 之外\n2. 诊断卡片显示可打卡时段，时段外的时间点会告警\n3. 新增「对齐时段」按钮，一键把时间点改到时段内\n4. 添加时间点时不在时段内立即警告\n5. 执行结果单独标出「未真正打卡」的账号并附原因\n6. 账号卡片显示失败具体原因\n7. 电脑版维持 4.1.2",
     "force": false
   }
 }
