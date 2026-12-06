@@ -1,17 +1,17 @@
 {
   "android": {
-    "versionCode": 53,
-    "versionName": "4.2.3",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.2.3/ZhongnanGuanjia-android-4.2.3.apk",
-    "sha256": "181cd566166d49d4aa65868a832685e87911bac5ddc885d1684fcd4ea83bc3d1",
-    "notes": "1. 检查更新失败时显示清单地址与原因\\n2. 应用内更新正式启用",
+    "versionCode": 54,
+    "versionName": "4.2.4",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.2.4/ZhongnanGuanjia-android-4.2.4.apk",
+    "sha256": "35ca076aa6b7fd88d4189d947f3069f71d3d4292c5499f095e4c70528aba1882",
+    "notes": "1. 检查更新支持多通道回退（raw 不通时自动改用 jsDelivr / 镜像）\n2. 下载同样支持镜像回退\n3. 失败时显示每个通道的具体错误",
     "force": false
   },
   "windows": {
-    "version": "4.0.9",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.2.3/ZhongnanGuanjia-windows-4.0.9.exe",
-    "sha256": "5e9c52221110e7d31db3e027829a8852176e4a3b052486fef0a52b5598fa96b0",
-    "notes": "1. 同步更新诊断\\n2. 应用内更新正式启用",
+    "version": "4.1.0",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.2.4/ZhongnanGuanjia-windows-4.1.0.exe",
+    "sha256": "ebde0badc493e9132cb3b2bbb4419301d1be87aa218c888508827ab2432d62fa",
+    "notes": "1. 检查更新多通道回退\n2. 下载镜像回退",
     "force": false
   }
 }
