@@ -1,17 +1,17 @@
 {
   "android": {
-    "versionCode": 55,
-    "versionName": "4.2.5",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.2.5/ZhongnanGuanjia-android-4.2.5.apk",
-    "sha256": "b0a1227e3c46b8f1201d52ee8e0b224260938a9ba7e8f9e866ba87c271103831",
-    "notes": "1. 更新通道顺序优化：raw → ghfast.top → gh-proxy.com → jsDelivr\n2. 单通道超时 5 秒，快速切换\n3. 下载支持镜像回退\n4. 失败时显示每个通道的错误",
+    "versionCode": 56,
+    "versionName": "4.2.6",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.2.6/ZhongnanGuanjia-android-4.2.6.apk",
+    "sha256": "687d4bdf5c7199ca050b09624db87b3902511994092cc5555663c01e7a250a8e",
+    "notes": "1. 导入课表只保留「从信息门户登录」（统一身份认证），去掉教务密码/验证码/JSESSIONID/粘贴文本等入口\n2. 修好门户→教务链路：走门户里的「本科生教务」SSO 入口（sso.jsp），登录后自动进入教务并导入课表\n3. 手机版：内置浏览器登录成功后自动跳回并导入；失败可用已保存的信息门户账号一键登录\n4. 电脑版：优先自动登录；需要验证码时打开信息门户登录窗口，登录完成自动导入\n5. 电脑版4.1.2 / 手机版4.2.6",
     "force": false
   },
   "windows": {
-    "version": "4.1.1",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.2.5/ZhongnanGuanjia-windows-4.1.1.exe",
-    "sha256": "b154816394a06d8aab1dd7974dd8805a85b3f4d2b502157ae4331fb1f956f3db",
-    "notes": "1. 检查更新多通道回退\n2. 下载镜像回退",
+    "version": "4.1.2",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.2.6/ZhongnanGuanjia-windows-4.1.2.exe",
+    "sha256": "8c8499301f66bba6f4206ab46fb6f95f6c41bd613adaeefe4c0f5a3267e6df65",
+    "notes": "1. 导入课表只保留「从信息门户登录」（统一身份认证），去掉教务密码/验证码/JSESSIONID/粘贴文本等入口\n2. 修好门户→教务链路：走门户里的「本科生教务」SSO 入口（sso.jsp），登录后自动进入教务并导入课表\n3. 手机版：内置浏览器登录成功后自动跳回并导入；失败可用已保存的信息门户账号一键登录\n4. 电脑版：优先自动登录；需要验证码时打开信息门户登录窗口，登录完成自动导入\n5. 电脑版4.1.2 / 手机版4.2.6",
     "force": false
   }
 }
