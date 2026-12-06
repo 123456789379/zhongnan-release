@@ -1,17 +1,17 @@
 {
   "android": {
-    "versionCode": 56,
-    "versionName": "4.2.6",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.2.6/ZhongnanGuanjia-android-4.2.6.apk",
-    "sha256": "687d4bdf5c7199ca050b09624db87b3902511994092cc5555663c01e7a250a8e",
-    "notes": "1. 导入课表只保留「从信息门户登录」（统一身份认证），去掉教务密码/验证码/JSESSIONID/粘贴文本等入口\n2. 修好门户→教务链路：走门户里的「本科生教务」SSO 入口（sso.jsp），登录后自动进入教务并导入课表\n3. 手机版：内置浏览器登录成功后自动跳回并导入；失败可用已保存的信息门户账号一键登录\n4. 电脑版：优先自动登录；需要验证码时打开信息门户登录窗口，登录完成自动导入\n5. 电脑版4.1.2 / 手机版4.2.6",
+    "versionCode": 57,
+    "versionName": "4.2.7",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.2.7/ZhongnanGuanjia-android-4.2.7.apk",
+    "sha256": "6b8c576a78c56c48d7a35fcc3c3e3cc1fa6c6ab97d574cc1e0531480cd1df313",
+    "notes": "1. 修复定时打卡到点完全不执行：兜底任务与后台守护两条通道此前被去重逻辑误杀\n2. 去重改为按「设定时间点槽位」，三条通道共享，不再误杀补跑\n3. 新增「打开 App 自动补跑」（3 小时内错过的时间点）\n4. Android 13+ 精确闹钟自动授予（USE_EXACT_ALARM）\n5. 后台守护默认开启，诊断卡片新增六项通道状态与 24 小时无记录告警\n6. 电脑版维持 4.1.2",
     "force": false
   },
   "windows": {
     "version": "4.1.2",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.2.6/ZhongnanGuanjia-windows-4.1.2.exe",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.2.7/ZhongnanGuanjia-windows-4.1.2.exe",
     "sha256": "8c8499301f66bba6f4206ab46fb6f95f6c41bd613adaeefe4c0f5a3267e6df65",
-    "notes": "1. 导入课表只保留「从信息门户登录」（统一身份认证），去掉教务密码/验证码/JSESSIONID/粘贴文本等入口\n2. 修好门户→教务链路：走门户里的「本科生教务」SSO 入口（sso.jsp），登录后自动进入教务并导入课表\n3. 手机版：内置浏览器登录成功后自动跳回并导入；失败可用已保存的信息门户账号一键登录\n4. 电脑版：优先自动登录；需要验证码时打开信息门户登录窗口，登录完成自动导入\n5. 电脑版4.1.2 / 手机版4.2.6",
+    "notes": "1. 修复定时打卡到点完全不执行：兜底任务与后台守护两条通道此前被去重逻辑误杀\n2. 去重改为按「设定时间点槽位」，三条通道共享，不再误杀补跑\n3. 新增「打开 App 自动补跑」（3 小时内错过的时间点）\n4. Android 13+ 精确闹钟自动授予（USE_EXACT_ALARM）\n5. 后台守护默认开启，诊断卡片新增六项通道状态与 24 小时无记录告警\n6. 电脑版维持 4.1.2",
     "force": false
   }
 }
