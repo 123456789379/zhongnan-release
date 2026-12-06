@@ -1,0 +1,17 @@
+{
+  "android": {
+    "versionCode": 52,
+    "versionName": "4.2.2",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.2.2/ZhongnanGuanjia-android-4.2.2.apk",
+    "sha256": "8647b3eedcb4e0fde2083b51bbe1b4c09d305e11044562aa7d66918c97365d9d",
+    "notes": "1. 应用内更新（无需重装）\n2. 一键登录入口补齐：打卡页顶栏 / 更多页\n3. 未保存密码时可临时输入\n4. 修复打卡「操作太快」误报\n5. 定时打卡诊断可读化",
+    "force": false
+  },
+  "windows": {
+    "version": "4.0.8",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.2.2/ZhongnanGuanjia-windows-4.0.8.exe",
+    "sha256": "565b1f5b22eb09e79e57dfb79982bc659586af9fb2f54eecb4d4949bd6198c77",
+    "notes": "1. 应用内更新（自动替换 exe 并重启）\n2. 一键登录\n3. 修复日志中文乱码\n4. 新增「用已登录浏览器会话」导入课表",
+    "force": false
+  }
+}
