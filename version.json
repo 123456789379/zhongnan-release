@@ -1,17 +1,17 @@
 {
   "android": {
-    "versionCode": 71,
-    "versionName": "4.9.0",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.9.0/ZhongnanGuanjia-android-4.9.0.apk",
-    "sha256": "2527233de1b876f0573ad4a0026de6ce119f4bbbc235e1ea01b6d9990df4d94f",
-    "notes": "1. 首页 + 我的 全面 UI 改版（统一设计令牌与视觉层级）\n2. 首页：问候区/一键登录卡/今日课程主视觉/2x2数据卡/课程列表/最近考试/快捷服务2x4/待办\n3. 我的：用户渐变卡/账号与安全混合卡片/学习/通知/个性化三列/数据管理/关于\n4. 底部导航改为圆角悬浮式\n5. 深色模式新增配套配色\n6. 业务逻辑与接口完全不变\n7. 电脑版维持 4.1.2",
+    "versionCode": 72,
+    "versionName": "4.9.1",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.9.1/ZhongnanGuanjia-android-4.9.1.apk",
+    "sha256": "34b3080410e815fb72c3aec70368a8a03dd7725611317d23c93cef2a95d1c9ab",
+    "notes": "1. 「退出登录」改为一键退出：清除主账号密码、教务/邮箱/畅课/图书馆会话、校园卡令牌、打卡登录态\n2. 保留本地课表、作业、提醒、考试缓存与外观设置\n3. 退出后回到首页，横幅提示重新登录\n4. 电脑版维持 4.1.2",
     "force": false
   },
   "windows": {
     "version": "4.1.2",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.9.0/ZhongnanGuanjia-windows-4.1.2.exe",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.9.1/ZhongnanGuanjia-windows-4.1.2.exe",
     "sha256": "8c8499301f66bba6f4206ab46fb6f95f6c41bd613adaeefe4c0f5a3267e6df65",
-    "notes": "1. 首页 + 我的 全面 UI 改版（统一设计令牌与视觉层级）\n2. 首页：问候区/一键登录卡/今日课程主视觉/2x2数据卡/课程列表/最近考试/快捷服务2x4/待办\n3. 我的：用户渐变卡/账号与安全混合卡片/学习/通知/个性化三列/数据管理/关于\n4. 底部导航改为圆角悬浮式\n5. 深色模式新增配套配色\n6. 业务逻辑与接口完全不变\n7. 电脑版维持 4.1.2",
+    "notes": "1. 「退出登录」改为一键退出：清除主账号密码、教务/邮箱/畅课/图书馆会话、校园卡令牌、打卡登录态\n2. 保留本地课表、作业、提醒、考试缓存与外观设置\n3. 退出后回到首页，横幅提示重新登录\n4. 电脑版维持 4.1.2",
     "force": false
   }
 }
