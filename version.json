@@ -1,17 +1,17 @@
 {
   "android": {
-    "versionCode": 67,
-    "versionName": "4.6.0",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.6.0/ZhongnanGuanjia-android-4.6.0.apk",
-    "sha256": "7b738e71388e4f817c31d990b493b18ead3761230cced987e82248c823a63c27",
-    "notes": "1. 邮箱修复：SSO 后需访问入口页建立会话，保存整包 Cookie（旧格式自动迁移）\n2. 畅课修复：原生页面 + 统一身份认证自动登录，可看真实待办\n3. 图书借阅：改为网页登录（学号+密码+验证码），自动记住 jwt\n4. 放行 CAS/畅课/图书馆登录链路的 http 跳转（登录提交仍 HTTPS）\n5. 电脑版维持 4.1.2",
+    "versionCode": 68,
+    "versionName": "4.7.0",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.7.0/ZhongnanGuanjia-android-4.7.0.apk",
+    "sha256": "fad86a4830748954d9ec0a3fc2f309f23a56b291ca5bef2a481baa2c2c2d0540",
+    "notes": "1. 首次打开引导后进入「登录信息门户」，登录一次即可\n2. 课表/考试/邮箱/畅课/首页概览复用该账号\n3. 打卡改为可选：登录不自动开启，需在打卡页打开开关\n4. 打卡页保留多账号（＋ 添加）批量打卡\n5. 信息门户主账号与打卡账号解耦（SSO 不受打卡开关影响）\n6. 未登录时首页横幅引导登录；支持稍后再说\n7. 电脑版维持 4.1.2",
     "force": false
   },
   "windows": {
     "version": "4.1.2",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.6.0/ZhongnanGuanjia-windows-4.1.2.exe",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.7.0/ZhongnanGuanjia-windows-4.1.2.exe",
     "sha256": "8c8499301f66bba6f4206ab46fb6f95f6c41bd613adaeefe4c0f5a3267e6df65",
-    "notes": "1. 邮箱修复：SSO 后需访问入口页建立会话，保存整包 Cookie（旧格式自动迁移）\n2. 畅课修复：原生页面 + 统一身份认证自动登录，可看真实待办\n3. 图书借阅：改为网页登录（学号+密码+验证码），自动记住 jwt\n4. 放行 CAS/畅课/图书馆登录链路的 http 跳转（登录提交仍 HTTPS）\n5. 电脑版维持 4.1.2",
+    "notes": "1. 首次打开引导后进入「登录信息门户」，登录一次即可\n2. 课表/考试/邮箱/畅课/首页概览复用该账号\n3. 打卡改为可选：登录不自动开启，需在打卡页打开开关\n4. 打卡页保留多账号（＋ 添加）批量打卡\n5. 信息门户主账号与打卡账号解耦（SSO 不受打卡开关影响）\n6. 未登录时首页横幅引导登录；支持稍后再说\n7. 电脑版维持 4.1.2",
     "force": false
   }
 }
