@@ -1,17 +1,17 @@
 {
   "android": {
-    "versionCode": 77,
-    "versionName": "4.9.6",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.9.6/ZhongnanGuanjia-android-4.9.6.apk",
-    "sha256": "60621990783c8668e8b1d92bca0540ffaa1ebae00e49aeba4a4ab7af380b1c76",
-    "notes": "1. 课表一键导入：有会话直接导入，无会话用信息门户账号静默登录后导入，全程无弹窗\n2. 导入完成后自动跳到当前教学周（修复导入后停在第1周、看着像没导入）\n3. 自动按教务校历设置开学第一周，新用户无需手动设置\n4. 会话过期自动静默重登一次再导入\n5. 一键退出登录：清除所有会话与课表/作业/提醒/考试缓存（二次确认）\n6. 修复退出登录会重置「参与打卡」开关\n7. 电脑版维持 4.1.2",
+    "versionCode": 81,
+    "versionName": "4.12.0",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.12.0/ZhongnanGuanjia-android-4.12.0.apk",
+    "sha256": "5ffb763f5fbf1fe89e28cc6b3cda6edb0e291c7caa1dc2e58464197e122dcdef",
+    "notes": "1. 新增 AI 助手：支持 DeepSeek/通义/智谱/Kimi/硅基流动/百川/星火/MiniMax 及自定义 OpenAI 兼容服务，Key 只存本机\n2. AI 快捷指令与指令跳转（今天的课/作业/考试/天气/余额/打开课表）\n3. 新增天气模块：首页天气卡片、下雨带伞提醒、每天早安问候（默认 07:00，可改）\n4. 首次使用引导支持左右滑动切换\n5. 安全加固：修复密码自动填充主机校验、Cookie 只写 HTTPS、明文放行收紧、会话加密存储\n6. 课表一键导入并自动跳到当前教学周\n7. 一键退出登录清空本地数据；修复参与打卡开关被重置\n8. 电脑版维持 4.1.2",
     "force": false
   },
   "windows": {
     "version": "4.1.2",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.9.6/ZhongnanGuanjia-windows-4.1.2.exe",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.12.0/ZhongnanGuanjia-windows-4.1.2.exe",
     "sha256": "8c8499301f66bba6f4206ab46fb6f95f6c41bd613adaeefe4c0f5a3267e6df65",
-    "notes": "1. 课表一键导入：有会话直接导入，无会话用信息门户账号静默登录后导入，全程无弹窗\n2. 导入完成后自动跳到当前教学周（修复导入后停在第1周、看着像没导入）\n3. 自动按教务校历设置开学第一周，新用户无需手动设置\n4. 会话过期自动静默重登一次再导入\n5. 一键退出登录：清除所有会话与课表/作业/提醒/考试缓存（二次确认）\n6. 修复退出登录会重置「参与打卡」开关\n7. 电脑版维持 4.1.2",
+    "notes": "1. 新增 AI 助手：支持 DeepSeek/通义/智谱/Kimi/硅基流动/百川/星火/MiniMax 及自定义 OpenAI 兼容服务，Key 只存本机\n2. AI 快捷指令与指令跳转（今天的课/作业/考试/天气/余额/打开课表）\n3. 新增天气模块：首页天气卡片、下雨带伞提醒、每天早安问候（默认 07:00，可改）\n4. 首次使用引导支持左右滑动切换\n5. 安全加固：修复密码自动填充主机校验、Cookie 只写 HTTPS、明文放行收紧、会话加密存储\n6. 课表一键导入并自动跳到当前教学周\n7. 一键退出登录清空本地数据；修复参与打卡开关被重置\n8. 电脑版维持 4.1.2",
     "force": false
   }
 }
