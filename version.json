@@ -1,17 +1,17 @@
 {
   "android": {
-    "versionCode": 68,
-    "versionName": "4.7.0",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.7.0/ZhongnanGuanjia-android-4.7.0.apk",
-    "sha256": "fad86a4830748954d9ec0a3fc2f309f23a56b291ca5bef2a481baa2c2c2d0540",
-    "notes": "1. 首次打开引导后进入「登录信息门户」，登录一次即可\n2. 课表/考试/邮箱/畅课/首页概览复用该账号\n3. 打卡改为可选：登录不自动开启，需在打卡页打开开关\n4. 打卡页保留多账号（＋ 添加）批量打卡\n5. 信息门户主账号与打卡账号解耦（SSO 不受打卡开关影响）\n6. 未登录时首页横幅引导登录；支持稍后再说\n7. 电脑版维持 4.1.2",
+    "versionCode": 69,
+    "versionName": "4.7.1",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.7.1/ZhongnanGuanjia-android-4.7.1.apk",
+    "sha256": "2949937232597db0d51aeb8fa39ad7baf9e622fee0d6230e1c692435c2764f85",
+    "notes": "1. 邮箱获取统一走信息门户网页登录（用户只看到统一身份认证登录页）\n2. 静默自动登录失败时自动弹出信息门户登录页\n3. 网页登录的起始地址改为 ca.csu.edu.cn 统一身份认证\n4. 网页登录保存整包 Cookie（Coremail + Coremail.sid）\n5. 隐藏「粘贴 Cookie」入口\n6. 电脑版维持 4.1.2",
     "force": false
   },
   "windows": {
     "version": "4.1.2",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.7.0/ZhongnanGuanjia-windows-4.1.2.exe",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.7.1/ZhongnanGuanjia-windows-4.1.2.exe",
     "sha256": "8c8499301f66bba6f4206ab46fb6f95f6c41bd613adaeefe4c0f5a3267e6df65",
-    "notes": "1. 首次打开引导后进入「登录信息门户」，登录一次即可\n2. 课表/考试/邮箱/畅课/首页概览复用该账号\n3. 打卡改为可选：登录不自动开启，需在打卡页打开开关\n4. 打卡页保留多账号（＋ 添加）批量打卡\n5. 信息门户主账号与打卡账号解耦（SSO 不受打卡开关影响）\n6. 未登录时首页横幅引导登录；支持稍后再说\n7. 电脑版维持 4.1.2",
+    "notes": "1. 邮箱获取统一走信息门户网页登录（用户只看到统一身份认证登录页）\n2. 静默自动登录失败时自动弹出信息门户登录页\n3. 网页登录的起始地址改为 ca.csu.edu.cn 统一身份认证\n4. 网页登录保存整包 Cookie（Coremail + Coremail.sid）\n5. 隐藏「粘贴 Cookie」入口\n6. 电脑版维持 4.1.2",
     "force": false
   }
 }
