@@ -1,17 +1,17 @@
 {
   "android": {
-    "versionCode": 70,
-    "versionName": "4.8.0",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.8.0/ZhongnanGuanjia-android-4.8.0.apk",
-    "sha256": "d4bfbea4c32a29b8a616f03f2a829fedf134377762bd5aa3038f17d5c5f0dc72",
-    "notes": "1. 作业页自动同步畅课作业（与手动记录一起显示）\n2. 卡片显示课程名/截止时间/剩余天数/已逾期\n3. 统计（待完成/即将截止/已完成）含畅课作业\n4. 首页「待完成作业」含畅课待办\n5. 点卡片进入畅课作业页；无会话时用信息门户主账号自动登录\n6. 电脑版维持 4.1.2",
+    "versionCode": 71,
+    "versionName": "4.9.0",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.9.0/ZhongnanGuanjia-android-4.9.0.apk",
+    "sha256": "2527233de1b876f0573ad4a0026de6ce119f4bbbc235e1ea01b6d9990df4d94f",
+    "notes": "1. 首页 + 我的 全面 UI 改版（统一设计令牌与视觉层级）\n2. 首页：问候区/一键登录卡/今日课程主视觉/2x2数据卡/课程列表/最近考试/快捷服务2x4/待办\n3. 我的：用户渐变卡/账号与安全混合卡片/学习/通知/个性化三列/数据管理/关于\n4. 底部导航改为圆角悬浮式\n5. 深色模式新增配套配色\n6. 业务逻辑与接口完全不变\n7. 电脑版维持 4.1.2",
     "force": false
   },
   "windows": {
     "version": "4.1.2",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.8.0/ZhongnanGuanjia-windows-4.1.2.exe",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.9.0/ZhongnanGuanjia-windows-4.1.2.exe",
     "sha256": "8c8499301f66bba6f4206ab46fb6f95f6c41bd613adaeefe4c0f5a3267e6df65",
-    "notes": "1. 作业页自动同步畅课作业（与手动记录一起显示）\n2. 卡片显示课程名/截止时间/剩余天数/已逾期\n3. 统计（待完成/即将截止/已完成）含畅课作业\n4. 首页「待完成作业」含畅课待办\n5. 点卡片进入畅课作业页；无会话时用信息门户主账号自动登录\n6. 电脑版维持 4.1.2",
+    "notes": "1. 首页 + 我的 全面 UI 改版（统一设计令牌与视觉层级）\n2. 首页：问候区/一键登录卡/今日课程主视觉/2x2数据卡/课程列表/最近考试/快捷服务2x4/待办\n3. 我的：用户渐变卡/账号与安全混合卡片/学习/通知/个性化三列/数据管理/关于\n4. 底部导航改为圆角悬浮式\n5. 深色模式新增配套配色\n6. 业务逻辑与接口完全不变\n7. 电脑版维持 4.1.2",
     "force": false
   }
 }
