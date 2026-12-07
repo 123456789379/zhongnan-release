@@ -1,17 +1,17 @@
 {
   "android": {
-    "versionCode": 69,
-    "versionName": "4.7.1",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.7.1/ZhongnanGuanjia-android-4.7.1.apk",
-    "sha256": "2949937232597db0d51aeb8fa39ad7baf9e622fee0d6230e1c692435c2764f85",
-    "notes": "1. 邮箱获取统一走信息门户网页登录（用户只看到统一身份认证登录页）\n2. 静默自动登录失败时自动弹出信息门户登录页\n3. 网页登录的起始地址改为 ca.csu.edu.cn 统一身份认证\n4. 网页登录保存整包 Cookie（Coremail + Coremail.sid）\n5. 隐藏「粘贴 Cookie」入口\n6. 电脑版维持 4.1.2",
+    "versionCode": 70,
+    "versionName": "4.8.0",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.8.0/ZhongnanGuanjia-android-4.8.0.apk",
+    "sha256": "d4bfbea4c32a29b8a616f03f2a829fedf134377762bd5aa3038f17d5c5f0dc72",
+    "notes": "1. 作业页自动同步畅课作业（与手动记录一起显示）\n2. 卡片显示课程名/截止时间/剩余天数/已逾期\n3. 统计（待完成/即将截止/已完成）含畅课作业\n4. 首页「待完成作业」含畅课待办\n5. 点卡片进入畅课作业页；无会话时用信息门户主账号自动登录\n6. 电脑版维持 4.1.2",
     "force": false
   },
   "windows": {
     "version": "4.1.2",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.7.1/ZhongnanGuanjia-windows-4.1.2.exe",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.8.0/ZhongnanGuanjia-windows-4.1.2.exe",
     "sha256": "8c8499301f66bba6f4206ab46fb6f95f6c41bd613adaeefe4c0f5a3267e6df65",
-    "notes": "1. 邮箱获取统一走信息门户网页登录（用户只看到统一身份认证登录页）\n2. 静默自动登录失败时自动弹出信息门户登录页\n3. 网页登录的起始地址改为 ca.csu.edu.cn 统一身份认证\n4. 网页登录保存整包 Cookie（Coremail + Coremail.sid）\n5. 隐藏「粘贴 Cookie」入口\n6. 电脑版维持 4.1.2",
+    "notes": "1. 作业页自动同步畅课作业（与手动记录一起显示）\n2. 卡片显示课程名/截止时间/剩余天数/已逾期\n3. 统计（待完成/即将截止/已完成）含畅课作业\n4. 首页「待完成作业」含畅课待办\n5. 点卡片进入畅课作业页；无会话时用信息门户主账号自动登录\n6. 电脑版维持 4.1.2",
     "force": false
   }
 }
