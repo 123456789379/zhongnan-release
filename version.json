@@ -1,17 +1,17 @@
 {
   "android": {
-    "versionCode": 63,
-    "versionName": "4.4.0",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.4.0/ZhongnanGuanjia-android-4.4.0.apk",
-    "sha256": "af2b097a1c8aeac4cfa1d5d40f23b4c365f38ec0f9f49d3e00878bb3aaf6ce32",
-    "notes": "1. 新增「考试安排」：从教务系统获取考试时间/考场/座位号\n2. 服务页 → 学习服务 → 考试安排\n3. 与导入课表共用教务会话，不用额外登录\n4. 按日期分组、倒计时、点击看详情、可切换学期\n5. 缓存 12 小时自动刷新\n6. 电脑版维持 4.1.2",
+    "versionCode": 64,
+    "versionName": "4.5.0",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.5.0/ZhongnanGuanjia-android-4.5.0.apk",
+    "sha256": "517a000bce1790db47acb03ae9cba63aeffcab8aa6d61ca367e3ec33ec0fa1ad",
+    "notes": "1. 首页直接显示校园卡余额（自动拉取，10 分钟内不重复请求）\n2. 首页直接显示今日打卡状态（自动查状态，不提交打卡）\n3. 手动/批量/定时打卡结果都会同步刷新首页\n4. 无卡令牌显示「未绑定」，查询失败不影响页面\n5. 电脑版维持 4.1.2",
     "force": false
   },
   "windows": {
     "version": "4.1.2",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.4.0/ZhongnanGuanjia-windows-4.1.2.exe",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.5.0/ZhongnanGuanjia-windows-4.1.2.exe",
     "sha256": "8c8499301f66bba6f4206ab46fb6f95f6c41bd613adaeefe4c0f5a3267e6df65",
-    "notes": "1. 新增「考试安排」：从教务系统获取考试时间/考场/座位号\n2. 服务页 → 学习服务 → 考试安排\n3. 与导入课表共用教务会话，不用额外登录\n4. 按日期分组、倒计时、点击看详情、可切换学期\n5. 缓存 12 小时自动刷新\n6. 电脑版维持 4.1.2",
+    "notes": "1. 首页直接显示校园卡余额（自动拉取，10 分钟内不重复请求）\n2. 首页直接显示今日打卡状态（自动查状态，不提交打卡）\n3. 手动/批量/定时打卡结果都会同步刷新首页\n4. 无卡令牌显示「未绑定」，查询失败不影响页面\n5. 电脑版维持 4.1.2",
     "force": false
   }
 }
