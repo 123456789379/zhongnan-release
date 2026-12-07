@@ -1,17 +1,17 @@
 {
   "android": {
-    "versionCode": 65,
-    "versionName": "4.5.1",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.5.1/ZhongnanGuanjia-android-4.5.1.apk",
-    "sha256": "fac7a73c5787f7a18dbbb6510f20d0dd96e0c4024236964a6ac31c92ac947701",
-    "notes": "1. 修复空教室「数据不准」：学校接口没有日期参数，此前传 date 被忽略，明天/选日期都是同一份数据\n2. 页面改为「今日实时」，去掉今天/明天/选日期\n3. 节次标签直接显示各节空闲间数\n4. 汇总区分「该节空闲」与「此刻实时空闲」\n5. 默认节次按当前时间定位，列表按楼层房间号排序\n6. 电脑版维持 4.1.2",
+    "versionCode": 66,
+    "versionName": "4.5.2",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.5.2/ZhongnanGuanjia-android-4.5.2.apk",
+    "sha256": "58ef024e68fbcc28c41cf88e54039faeeac547ef42ff312273cbd0c0fd4a1a56",
+    "notes": "1. 首页新增「最近考试」卡片：课程/时间/考场/座位/倒计时\n2. 复用课表导入的教务会话，失效时自动用信息门户账号 SSO\n3. 缓存 12 小时，无即将到来的考试时整块隐藏\n4. 修复跨年倒计时错误（此前显示「还有 365 天」）\n5. 点卡片或「查看全部考试」进入考试安排页\n6. 电脑版维持 4.1.2",
     "force": false
   },
   "windows": {
     "version": "4.1.2",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.5.1/ZhongnanGuanjia-windows-4.1.2.exe",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.5.2/ZhongnanGuanjia-windows-4.1.2.exe",
     "sha256": "8c8499301f66bba6f4206ab46fb6f95f6c41bd613adaeefe4c0f5a3267e6df65",
-    "notes": "1. 修复空教室「数据不准」：学校接口没有日期参数，此前传 date 被忽略，明天/选日期都是同一份数据\n2. 页面改为「今日实时」，去掉今天/明天/选日期\n3. 节次标签直接显示各节空闲间数\n4. 汇总区分「该节空闲」与「此刻实时空闲」\n5. 默认节次按当前时间定位，列表按楼层房间号排序\n6. 电脑版维持 4.1.2",
+    "notes": "1. 首页新增「最近考试」卡片：课程/时间/考场/座位/倒计时\n2. 复用课表导入的教务会话，失效时自动用信息门户账号 SSO\n3. 缓存 12 小时，无即将到来的考试时整块隐藏\n4. 修复跨年倒计时错误（此前显示「还有 365 天」）\n5. 点卡片或「查看全部考试」进入考试安排页\n6. 电脑版维持 4.1.2",
     "force": false
   }
 }
