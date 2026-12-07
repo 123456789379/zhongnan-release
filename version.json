@@ -1,17 +1,17 @@
 {
   "android": {
-    "versionCode": 59,
-    "versionName": "4.2.9",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.2.9/ZhongnanGuanjia-android-4.2.9.apk",
-    "sha256": "a6199b07b2967b51d0698c893c68d4989e31b3015a1e4318034db90740dada79",
-    "notes": "1. 新增「复制诊断」：一键导出定时打卡的完整状态（时间点/打卡时段/通道/失败原因原文）\n2. 用于定位「到点没动作」「有记录但没打卡」，学号已脱敏\n3. 其余功能与 4.2.8 一致\n4. 电脑版维持 4.1.2",
+    "versionCode": 61,
+    "versionName": "4.3.1",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.3.1/ZhongnanGuanjia-android-4.3.1.apk",
+    "sha256": "ef4f20a7eda4ffb153a193be1c12d6d93309641454eea55b92182d425420fe09",
+    "notes": "1. 定时打卡界面实时刷新：到点执行完立刻更新状态与日志，不再显示旧数据\n2. 修复测试触发后兜底任务重复补跑（改为只读最近执行时间做保护）\n3. 执行结果文案改为可读文本（不再输出原始 JSON）\n4. 先重排闹钟再渲染诊断卡片，避免「兜底未注册/下次闹钟过期」的误导\n5. 真机验证：20:05 闹钟触发，服务端记录 20:05:12 打卡成功\n6. 电脑版维持 4.1.2",
     "force": false
   },
   "windows": {
     "version": "4.1.2",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.2.9/ZhongnanGuanjia-windows-4.1.2.exe",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.3.1/ZhongnanGuanjia-windows-4.1.2.exe",
     "sha256": "8c8499301f66bba6f4206ab46fb6f95f6c41bd613adaeefe4c0f5a3267e6df65",
-    "notes": "1. 新增「复制诊断」：一键导出定时打卡的完整状态（时间点/打卡时段/通道/失败原因原文）\n2. 用于定位「到点没动作」「有记录但没打卡」，学号已脱敏\n3. 其余功能与 4.2.8 一致\n4. 电脑版维持 4.1.2",
+    "notes": "1. 定时打卡界面实时刷新：到点执行完立刻更新状态与日志，不再显示旧数据\n2. 修复测试触发后兜底任务重复补跑（改为只读最近执行时间做保护）\n3. 执行结果文案改为可读文本（不再输出原始 JSON）\n4. 先重排闹钟再渲染诊断卡片，避免「兜底未注册/下次闹钟过期」的误导\n5. 真机验证：20:05 闹钟触发，服务端记录 20:05:12 打卡成功\n6. 电脑版维持 4.1.2",
     "force": false
   }
 }
