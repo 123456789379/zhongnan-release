@@ -1,17 +1,17 @@
 {
   "android": {
-    "versionCode": 62,
-    "versionName": "4.3.2",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.3.2/ZhongnanGuanjia-android-4.3.2.apk",
-    "sha256": "2398a9851453d55eb0a5ecdd5693668b9d64726125996e463b87b82827fe85c7",
-    "notes": "1. 课表页整页左右滑动切换周次（星期栏/标题栏/网格/空白处都生效）\n2. 修复无子控件区域不响应滑动的问题\n3. 切换周次加横向滑入动画与轻震动，到第一周有回弹提示\n4. 一次手势只切一周，上下滚动不会误切\n5. 电脑版维持 4.1.2",
+    "versionCode": 63,
+    "versionName": "4.4.0",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.4.0/ZhongnanGuanjia-android-4.4.0.apk",
+    "sha256": "af2b097a1c8aeac4cfa1d5d40f23b4c365f38ec0f9f49d3e00878bb3aaf6ce32",
+    "notes": "1. 新增「考试安排」：从教务系统获取考试时间/考场/座位号\n2. 服务页 → 学习服务 → 考试安排\n3. 与导入课表共用教务会话，不用额外登录\n4. 按日期分组、倒计时、点击看详情、可切换学期\n5. 缓存 12 小时自动刷新\n6. 电脑版维持 4.1.2",
     "force": false
   },
   "windows": {
     "version": "4.1.2",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.3.2/ZhongnanGuanjia-windows-4.1.2.exe",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.4.0/ZhongnanGuanjia-windows-4.1.2.exe",
     "sha256": "8c8499301f66bba6f4206ab46fb6f95f6c41bd613adaeefe4c0f5a3267e6df65",
-    "notes": "1. 课表页整页左右滑动切换周次（星期栏/标题栏/网格/空白处都生效）\n2. 修复无子控件区域不响应滑动的问题\n3. 切换周次加横向滑入动画与轻震动，到第一周有回弹提示\n4. 一次手势只切一周，上下滚动不会误切\n5. 电脑版维持 4.1.2",
+    "notes": "1. 新增「考试安排」：从教务系统获取考试时间/考场/座位号\n2. 服务页 → 学习服务 → 考试安排\n3. 与导入课表共用教务会话，不用额外登录\n4. 按日期分组、倒计时、点击看详情、可切换学期\n5. 缓存 12 小时自动刷新\n6. 电脑版维持 4.1.2",
     "force": false
   }
 }
