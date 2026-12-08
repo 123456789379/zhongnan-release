@@ -2,16 +2,16 @@
   "android": {
     "versionCode": 100,
     "versionName": "4.18.1",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.1.5/ZhongnanGuanjia-android-4.18.1.apk",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.1.6/ZhongnanGuanjia-android-4.18.1.apk",
     "sha256": "1150b987eee58f7df3a873765c8f31211923a8564f68867b5e356992e33e8e80",
-    "notes": "1. 防封号：一键登录 60 秒冷却，连点直接提示等待\n2. 邮箱/畅课优先复用已保存会话，正常情况一键登录 0~1 次 CAS 登录\n3. 畅课不再静默登录，改浏览器登录一次并缓存\n4. 登录总闸门持久化：同账号 15 秒间隔、连败 2 次停 10 分钟，重启也生效\n5. 畅课作业同步（继承 4.1.4）",
+    "notes": "1. 修复一键登录点击后无反应（模态对话框阻塞登录启动）\n2. 同一轮多个模块不再报"操作太快"，自动等待登录槽位\n3. 冷却状态正确显示在模块行上\n4. 防封号：60 秒连点冷却（仅上一轮成功时生效）、会话复用、CAS 闸门持久化\n5. 畅课作业同步（继承 4.1.4）",
     "force": false
   },
   "windows": {
-    "version": "4.1.5",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.1.5/ZhongnanGuanjia-windows-4.1.5.exe",
-    "sha256": "8cc08842b3c256550dac3aa23ce7176e3a4397bc8e024d4e183ec44a455149f8",
-    "notes": "1. 防封号：一键登录 60 秒冷却，连点直接提示等待\n2. 邮箱/畅课优先复用已保存会话，正常情况一键登录 0~1 次 CAS 登录\n3. 畅课不再静默登录，改浏览器登录一次并缓存\n4. 登录总闸门持久化：同账号 15 秒间隔、连败 2 次停 10 分钟，重启也生效\n5. 畅课作业同步（继承 4.1.4）",
+    "version": "4.1.6",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.1.6/ZhongnanGuanjia-windows-4.1.6.exe",
+    "sha256": "d90e25ed2f749cdfc6a11b3e5cd8267340d5ffe2f1f309e6a5d29add65f6a7ff",
+    "notes": "1. 修复一键登录点击后无反应（模态对话框阻塞登录启动）\n2. 同一轮多个模块不再报"操作太快"，自动等待登录槽位\n3. 冷却状态正确显示在模块行上\n4. 防封号：60 秒连点冷却（仅上一轮成功时生效）、会话复用、CAS 闸门持久化\n5. 畅课作业同步（继承 4.1.4）",
     "force": false
   }
 }
