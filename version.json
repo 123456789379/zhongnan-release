@@ -2,16 +2,16 @@
   "android": {
     "versionCode": 100,
     "versionName": "4.18.1",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.1.4/ZhongnanGuanjia-android-4.18.1.apk",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.1.5/ZhongnanGuanjia-android-4.18.1.apk",
     "sha256": "1150b987eee58f7df3a873765c8f31211923a8564f68867b5e356992e33e8e80",
-    "notes": "1. 电脑版新增：一键登录自动同步畅课作业，作业页可手动「同步畅课」\n2. 静默登录被拦时引导浏览器登录一次，自动读回会话\n3. 首页待完成作业数量包含畅课待办，按截止时间排序\n4. 手机版保持 4.18.1（AI 连接诊断）",
+    "notes": "1. 防封号：一键登录 60 秒冷却，连点直接提示等待\n2. 邮箱/畅课优先复用已保存会话，正常情况一键登录 0~1 次 CAS 登录\n3. 畅课不再静默登录，改浏览器登录一次并缓存\n4. 登录总闸门持久化：同账号 15 秒间隔、连败 2 次停 10 分钟，重启也生效\n5. 畅课作业同步（继承 4.1.4）",
     "force": false
   },
   "windows": {
-    "version": "4.1.4",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.1.4/ZhongnanGuanjia-windows-4.1.4.exe",
-    "sha256": "0ea41ce57ffc5ff4f4c49b003e14ad6ee9e456d83137b680c63c83fdff945397",
-    "notes": "1. 电脑版新增：一键登录自动同步畅课作业，作业页可手动「同步畅课」\n2. 静默登录被拦时引导浏览器登录一次，自动读回会话\n3. 首页待完成作业数量包含畅课待办，按截止时间排序\n4. 手机版保持 4.18.1（AI 连接诊断）",
+    "version": "4.1.5",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.1.5/ZhongnanGuanjia-windows-4.1.5.exe",
+    "sha256": "8cc08842b3c256550dac3aa23ce7176e3a4397bc8e024d4e183ec44a455149f8",
+    "notes": "1. 防封号：一键登录 60 秒冷却，连点直接提示等待\n2. 邮箱/畅课优先复用已保存会话，正常情况一键登录 0~1 次 CAS 登录\n3. 畅课不再静默登录，改浏览器登录一次并缓存\n4. 登录总闸门持久化：同账号 15 秒间隔、连败 2 次停 10 分钟，重启也生效\n5. 畅课作业同步（继承 4.1.4）",
     "force": false
   }
 }
