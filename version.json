@@ -1,17 +1,17 @@
 {
     "windows":  {
-                    "notes":  "1. 兜底任务自愈重排闹钟（10 分钟节流，避免循环耗电）\n2. 打卡闹钟加第三重触发（设定时间 +30 分钟）\n3. 打开 App 自动补跑、前台服务守护、电池白名单保持\n4. 电脑版 4.1.6：一键登录修复与防封号",
+                    "notes":  "1. 修复「显示打卡成功实际没打上」：字符串 \"0\"/\"false\" 曾被当成 true\n2. 诊断报告新增状态接口原始返回，便于定位服务端真实结果\n3. 兜底任务自愈重排闹钟（10 分钟节流）\n4. 打卡闹钟三重触发 + 打开 App 自动补跑\n5. 电脑版 4.1.6：一键登录修复与防封号",
                     "force":  false,
-                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.19.6/ZhongnanGuanjia-windows-4.1.6.exe",
+                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.19.7/ZhongnanGuanjia-windows-4.1.6.exe",
                     "version":  "4.1.6",
                     "sha256":  "d90e25ed2f749cdfc6a11b3e5cd8267340d5ffe2f1f309e6a5d29add65f6a7ff"
                 },
     "android":  {
                     "force":  false,
-                    "versionName":  "4.19.6",
-                    "sha256":  "59de017765d75e607e87db8b9b53318bf21ec1fd8ee40e6d7f28b9556a41b693",
-                    "versionCode":  107,
-                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.19.6/ZhongnanGuanjia-android-4.19.6.apk",
-                    "notes":  "1. 兜底任务自愈重排闹钟（10 分钟节流，避免循环耗电）\n2. 打卡闹钟加第三重触发（设定时间 +30 分钟）\n3. 打开 App 自动补跑、前台服务守护、电池白名单保持\n4. 电脑版 4.1.6：一键登录修复与防封号"
+                    "versionName":  "4.19.7",
+                    "sha256":  "289c2695ffabf10d86ea9c585e52169a12fb9caadf369991857eea557025ff9e",
+                    "versionCode":  108,
+                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.19.7/ZhongnanGuanjia-android-4.19.7.apk",
+                    "notes":  "1. 修复「显示打卡成功实际没打上」：字符串 \"0\"/\"false\" 曾被当成 true\n2. 诊断报告新增状态接口原始返回，便于定位服务端真实结果\n3. 兜底任务自愈重排闹钟（10 分钟节流）\n4. 打卡闹钟三重触发 + 打开 App 自动补跑\n5. 电脑版 4.1.6：一键登录修复与防封号"
                 }
 }
