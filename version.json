@@ -1,17 +1,17 @@
 {
     "windows":  {
-                    "notes":  "1. 修复到点未自动打卡：启动时自愈重排闹钟（升级/重装/被停止后自动恢复）\n2. 自动打卡失败不再占死当天槽位，兜底与补跑仍可重试\n3. 打开 App 就补跑：首页与打卡页双入口，只按“今天是否已打卡”判断\n4. 电脑版 4.1.6：修复一键登录无反应 + 防封号节流\n5. 新增补跑判定单元测试 6 组",
+                    "notes":  "1. 兜底任务自愈重排闹钟（10 分钟节流，避免循环耗电）\n2. 打卡闹钟加第三重触发（设定时间 +30 分钟）\n3. 打开 App 自动补跑、前台服务守护、电池白名单保持\n4. 电脑版 4.1.6：一键登录修复与防封号",
                     "force":  false,
-                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.19.4/ZhongnanGuanjia-windows-4.1.6.exe",
+                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.19.6/ZhongnanGuanjia-windows-4.1.6.exe",
                     "version":  "4.1.6",
                     "sha256":  "d90e25ed2f749cdfc6a11b3e5cd8267340d5ffe2f1f309e6a5d29add65f6a7ff"
                 },
     "android":  {
                     "force":  false,
-                    "versionName":  "4.19.4",
-                    "sha256":  "58167a9ec8b9dbee66f72886c5d89def188764ed96e34946d1f9d7e2fe9f7311",
-                    "versionCode":  105,
-                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.19.4/ZhongnanGuanjia-android-4.19.4.apk",
-                    "notes":  "1. 修复到点未自动打卡：启动时自愈重排闹钟（升级/重装/被停止后自动恢复）\n2. 自动打卡失败不再占死当天槽位，兜底与补跑仍可重试\n3. 打开 App 就补跑：首页与打卡页双入口，只按“今天是否已打卡”判断\n4. 电脑版 4.1.6：修复一键登录无反应 + 防封号节流\n5. 新增补跑判定单元测试 6 组"
+                    "versionName":  "4.19.6",
+                    "sha256":  "59de017765d75e607e87db8b9b53318bf21ec1fd8ee40e6d7f28b9556a41b693",
+                    "versionCode":  107,
+                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.19.6/ZhongnanGuanjia-android-4.19.6.apk",
+                    "notes":  "1. 兜底任务自愈重排闹钟（10 分钟节流，避免循环耗电）\n2. 打卡闹钟加第三重触发（设定时间 +30 分钟）\n3. 打开 App 自动补跑、前台服务守护、电池白名单保持\n4. 电脑版 4.1.6：一键登录修复与防封号"
                 }
 }
