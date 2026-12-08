@@ -1,17 +1,17 @@
 {
   "android": {
-    "versionCode": 81,
-    "versionName": "4.12.0",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.12.0/ZhongnanGuanjia-android-4.12.0.apk",
-    "sha256": "5ffb763f5fbf1fe89e28cc6b3cda6edb0e291c7caa1dc2e58464197e122dcdef",
-    "notes": "1. 新增 AI 助手：支持 DeepSeek/通义/智谱/Kimi/硅基流动/百川/星火/MiniMax 及自定义 OpenAI 兼容服务，Key 只存本机\n2. AI 快捷指令与指令跳转（今天的课/作业/考试/天气/余额/打开课表）\n3. 新增天气模块：首页天气卡片、下雨带伞提醒、每天早安问候（默认 07:00，可改）\n4. 首次使用引导支持左右滑动切换\n5. 安全加固：修复密码自动填充主机校验、Cookie 只写 HTTPS、明文放行收紧、会话加密存储\n6. 课表一键导入并自动跳到当前教学周\n7. 一键退出登录清空本地数据；修复参与打卡开关被重置\n8. 电脑版维持 4.1.2",
+    "versionCode": 89,
+    "versionName": "4.14.2",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.14.2/ZhongnanGuanjia-android-4.14.2.apk",
+    "sha256": "f5bf1d73e5c730034db7e2f067178090b47f68a4201cbd87a0ca99ae46c2f8a6",
+    "notes": "1. 空教室修复：内置教学楼列表兜底，换手机/接口异常/非校园网也能切换教学楼\n2. 空教室：缓存上次楼栋列表，进页面先显示再刷新，失败有明确校园网提示\n3. 运行控制（手机）：我的→运行控制，可只停后台服务或彻底卸载\n4. 运行控制（电脑）：设置→运行控制→一键终止所有服务并退出\n5. 修复部分机型点「停止服务」闪退\n6. 修复电脑版无法构建的问题",
     "force": false
   },
   "windows": {
-    "version": "4.1.2",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.12.0/ZhongnanGuanjia-windows-4.1.2.exe",
-    "sha256": "8c8499301f66bba6f4206ab46fb6f95f6c41bd613adaeefe4c0f5a3267e6df65",
-    "notes": "1. 新增 AI 助手：支持 DeepSeek/通义/智谱/Kimi/硅基流动/百川/星火/MiniMax 及自定义 OpenAI 兼容服务，Key 只存本机\n2. AI 快捷指令与指令跳转（今天的课/作业/考试/天气/余额/打开课表）\n3. 新增天气模块：首页天气卡片、下雨带伞提醒、每天早安问候（默认 07:00，可改）\n4. 首次使用引导支持左右滑动切换\n5. 安全加固：修复密码自动填充主机校验、Cookie 只写 HTTPS、明文放行收紧、会话加密存储\n6. 课表一键导入并自动跳到当前教学周\n7. 一键退出登录清空本地数据；修复参与打卡开关被重置\n8. 电脑版维持 4.1.2",
+    "version": "4.1.3",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.14.2/ZhongnanGuanjia-windows-4.1.3.exe",
+    "sha256": "1d8b91e3034a861412702bd5511ac1e5424a6ccd36e78611b31ed2a731c5f0ff",
+    "notes": "1. 空教室修复：内置教学楼列表兜底，换手机/接口异常/非校园网也能切换教学楼\n2. 空教室：缓存上次楼栋列表，进页面先显示再刷新，失败有明确校园网提示\n3. 运行控制（手机）：我的→运行控制，可只停后台服务或彻底卸载\n4. 运行控制（电脑）：设置→运行控制→一键终止所有服务并退出\n5. 修复部分机型点「停止服务」闪退\n6. 修复电脑版无法构建的问题",
     "force": false
   }
 }
