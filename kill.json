@@ -1,5 +1,5 @@
 {
-  "disabled": true,
-  "message": "管理员已停用本软件",
-  "updated_at": "2026-12-08T04:40:00Z"
+  "disabled": false,
+  "message": "服务已停止，请联系管理员。",
+  "updated_at": "2026-12-08T04:45:00Z"
 }
