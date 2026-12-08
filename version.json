@@ -1,17 +1,17 @@
 {
     "windows":  {
-                    "notes":  "1. 修复一键登录点击后无反应（模态对话框阻塞登录启动）\n2. 同一轮多个模块不再报「操作太快」，自动等待登录槽位\n3. 冷却状态正确显示在模块行上\n4. 防封号：60 秒连点冷却（仅上一轮成功时生效）、会话复用、CAS 闸门持久化\n5. 畅课作业同步（继承 4.1.4）",
+                    "notes":  "1. 修复到点未自动打卡：启动时自愈重排闹钟（升级/重装/被停止后自动恢复）\n2. 自动打卡失败不再占死当天槽位，兜底与补跑仍可重试\n3. 打开 App 就补跑：首页与打卡页双入口，只按“今天是否已打卡”判断\n4. 电脑版 4.1.6：修复一键登录无反应 + 防封号节流\n5. 新增补跑判定单元测试 6 组",
                     "force":  false,
-                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.1.6/ZhongnanGuanjia-windows-4.1.6.exe",
+                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.19.4/ZhongnanGuanjia-windows-4.1.6.exe",
                     "version":  "4.1.6",
                     "sha256":  "d90e25ed2f749cdfc6a11b3e5cd8267340d5ffe2f1f309e6a5d29add65f6a7ff"
                 },
     "android":  {
                     "force":  false,
-                    "versionName":  "4.18.1",
-                    "sha256":  "1150b987eee58f7df3a873765c8f31211923a8564f68867b5e356992e33e8e80",
-                    "versionCode":  100,
-                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.1.6/ZhongnanGuanjia-android-4.18.1.apk",
-                    "notes":  "1. 修复一键登录点击后无反应（模态对话框阻塞登录启动）\n2. 同一轮多个模块不再报「操作太快」，自动等待登录槽位\n3. 冷却状态正确显示在模块行上\n4. 防封号：60 秒连点冷却（仅上一轮成功时生效）、会话复用、CAS 闸门持久化\n5. 畅课作业同步（继承 4.1.4）"
+                    "versionName":  "4.19.4",
+                    "sha256":  "58167a9ec8b9dbee66f72886c5d89def188764ed96e34946d1f9d7e2fe9f7311",
+                    "versionCode":  105,
+                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.19.4/ZhongnanGuanjia-android-4.19.4.apk",
+                    "notes":  "1. 修复到点未自动打卡：启动时自愈重排闹钟（升级/重装/被停止后自动恢复）\n2. 自动打卡失败不再占死当天槽位，兜底与补跑仍可重试\n3. 打开 App 就补跑：首页与打卡页双入口，只按“今天是否已打卡”判断\n4. 电脑版 4.1.6：修复一键登录无反应 + 防封号节流\n5. 新增补跑判定单元测试 6 组"
                 }
 }
