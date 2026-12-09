@@ -1,17 +1,17 @@
 {
     "windows":  {
-                    "notes":  "1. 新增公告功能：打开 App 弹远端公告（圆角卡片美化、深色模式适配、同一条只弹一次）\n2. 首次公告：使用须知与重要提示（含打卡权限调整、反馈邮箱）\n3. 修复打卡误报「已打卡」（字符串 \"0\"/\"false\" 解析）\n4. 诊断报告新增状态接口原始返回\n5. 兜底任务自愈重排闹钟、打卡三重触发、打开 App 自动补跑",
+                    "notes":  "1. 大物实验：每周五 08:00 自动检查课表更新，有变化发通知（导入过课表会自动同步）\n2. 大物实验模块：实验课表 + 实验成绩（WebView 登录一次，会话加密保存）\n3. 实验课一键导入课表（按第一周周一自动对齐周次）\n4. 每周闹钟支持开机/启动自愈补排\n5. 电脑版 4.1.6 保持",
                     "force":  false,
-                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.20.5/ZhongnanGuanjia-windows-4.1.6.exe",
+                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.21.1/ZhongnanGuanjia-windows-4.1.6.exe",
                     "version":  "4.1.6",
                     "sha256":  "d90e25ed2f749cdfc6a11b3e5cd8267340d5ffe2f1f309e6a5d29add65f6a7ff"
                 },
     "android":  {
                     "force":  false,
-                    "versionName":  "4.20.5",
-                    "sha256":  "d0daa4a139bbf2ad1ad4760bd02dbfc6820e52a0541caf53ee100b30af8f233f",
-                    "versionCode":  114,
-                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.20.5/ZhongnanGuanjia-android-4.20.5.apk",
-                    "notes":  "1. 新增公告功能：打开 App 弹远端公告（圆角卡片美化、深色模式适配、同一条只弹一次）\n2. 首次公告：使用须知与重要提示（含打卡权限调整、反馈邮箱）\n3. 修复打卡误报「已打卡」（字符串 \"0\"/\"false\" 解析）\n4. 诊断报告新增状态接口原始返回\n5. 兜底任务自愈重排闹钟、打卡三重触发、打开 App 自动补跑"
+                    "versionName":  "4.21.1",
+                    "sha256":  "6f8d076597247f64723eadb451b871bbf4cb06b5b23a3a1f528a9e19d40e9339",
+                    "versionCode":  116,
+                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.21.1/ZhongnanGuanjia-android-4.21.1.apk",
+                    "notes":  "1. 大物实验：每周五 08:00 自动检查课表更新，有变化发通知（导入过课表会自动同步）\n2. 大物实验模块：实验课表 + 实验成绩（WebView 登录一次，会话加密保存）\n3. 实验课一键导入课表（按第一周周一自动对齐周次）\n4. 每周闹钟支持开机/启动自愈补排\n5. 电脑版 4.1.6 保持"
                 }
 }
