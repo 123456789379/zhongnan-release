@@ -1,17 +1,17 @@
 {
     "windows":  {
-                    "notes":  "1. 新增「畅课课件」：按章节列出课程 PPT/PDF，一键下载到手机\n2. 新增「校园动态」桌面小组件：可滚动展示今日课程/考试/作业/实验\n3. 三个小组件已命名区分：今日课表 / 紧凑课表 / 校园动态\n4. 修复「我的」页重复三个「个性化」标题\n5. 修复打开 App 提前补打卡（设 08:30 却在 08:01 打上）",
+                    "notes":  "1. 新增「学习通作业」：App 内浏览我学的课（任务/章节/作业/考试/资料）\n2. 学习通首次移动版登录，会话加密保存，重启自动恢复\n3. 畅课课件下载、校园动态小组件保持\n4. 打卡误报与提前打卡问题修复保持",
                     "force":  false,
-                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.22.1/ZhongnanGuanjia-windows-4.1.6.exe",
+                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.23.0/ZhongnanGuanjia-windows-4.1.6.exe",
                     "version":  "4.1.6",
                     "sha256":  "d90e25ed2f749cdfc6a11b3e5cd8267340d5ffe2f1f309e6a5d29add65f6a7ff"
                 },
     "android":  {
                     "force":  false,
-                    "versionName":  "4.22.1",
-                    "sha256":  "4c3262c73af031950b75d0b9e33b0c972019b9eb6413d94c1c9cc5398b432582",
-                    "versionCode":  122,
-                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.22.1/ZhongnanGuanjia-android-4.22.1.apk",
-                    "notes":  "1. 新增「畅课课件」：按章节列出课程 PPT/PDF，一键下载到手机\n2. 新增「校园动态」桌面小组件：可滚动展示今日课程/考试/作业/实验\n3. 三个小组件已命名区分：今日课表 / 紧凑课表 / 校园动态\n4. 修复「我的」页重复三个「个性化」标题\n5. 修复打开 App 提前补打卡（设 08:30 却在 08:01 打上）"
+                    "versionName":  "4.23.0",
+                    "sha256":  "9c8f8be01d07182f29e3b619d2c25b808490ade3231469215ef3a899b4d69607",
+                    "versionCode":  124,
+                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.23.0/ZhongnanGuanjia-android-4.23.0.apk",
+                    "notes":  "1. 新增「学习通作业」：App 内浏览我学的课（任务/章节/作业/考试/资料）\n2. 学习通首次移动版登录，会话加密保存，重启自动恢复\n3. 畅课课件下载、校园动态小组件保持\n4. 打卡误报与提前打卡问题修复保持"
                 }
 }
