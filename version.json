@@ -1,17 +1,17 @@
 {
     "windows":  {
-                    "notes":  "1. 大物实验：每周五 08:00 自动检查课表更新，有变化发通知（导入过课表会自动同步）\n2. 大物实验模块：实验课表 + 实验成绩（WebView 登录一次，会话加密保存）\n3. 实验课一键导入课表（按第一周周一自动对齐周次）\n4. 每周闹钟支持开机/启动自愈补排\n5. 电脑版 4.1.6 保持",
+                    "notes":  "1. 新增「畅课课件」：按章节列出课程 PPT/PDF，一键下载到手机\n2. 新增「校园动态」桌面小组件：可滚动展示今日课程/考试/作业/实验\n3. 三个小组件已命名区分：今日课表 / 紧凑课表 / 校园动态\n4. 修复「我的」页重复三个「个性化」标题\n5. 修复打开 App 提前补打卡（设 08:30 却在 08:01 打上）",
                     "force":  false,
-                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.21.1/ZhongnanGuanjia-windows-4.1.6.exe",
+                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.22.1/ZhongnanGuanjia-windows-4.1.6.exe",
                     "version":  "4.1.6",
                     "sha256":  "d90e25ed2f749cdfc6a11b3e5cd8267340d5ffe2f1f309e6a5d29add65f6a7ff"
                 },
     "android":  {
                     "force":  false,
-                    "versionName":  "4.21.1",
-                    "sha256":  "6f8d076597247f64723eadb451b871bbf4cb06b5b23a3a1f528a9e19d40e9339",
-                    "versionCode":  116,
-                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.21.1/ZhongnanGuanjia-android-4.21.1.apk",
-                    "notes":  "1. 大物实验：每周五 08:00 自动检查课表更新，有变化发通知（导入过课表会自动同步）\n2. 大物实验模块：实验课表 + 实验成绩（WebView 登录一次，会话加密保存）\n3. 实验课一键导入课表（按第一周周一自动对齐周次）\n4. 每周闹钟支持开机/启动自愈补排\n5. 电脑版 4.1.6 保持"
+                    "versionName":  "4.22.1",
+                    "sha256":  "4c3262c73af031950b75d0b9e33b0c972019b9eb6413d94c1c9cc5398b432582",
+                    "versionCode":  122,
+                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.22.1/ZhongnanGuanjia-android-4.22.1.apk",
+                    "notes":  "1. 新增「畅课课件」：按章节列出课程 PPT/PDF，一键下载到手机\n2. 新增「校园动态」桌面小组件：可滚动展示今日课程/考试/作业/实验\n3. 三个小组件已命名区分：今日课表 / 紧凑课表 / 校园动态\n4. 修复「我的」页重复三个「个性化」标题\n5. 修复打开 App 提前补打卡（设 08:30 却在 08:01 打上）"
                 }
 }
