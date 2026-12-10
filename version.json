@@ -1,17 +1,17 @@
 {
     "windows":  {
-                    "notes":  "1. 新增「智慧树」：App 内登录（手机号+密码 / 微信），会话加密保存\n2. 登录后一键用浏览器打开在线学堂，可查看课程、作业与任务\n3. 学习通：任务点进度 + 按专题分组的章节清单 + 网页直达\n4. 畅课课件、校园动态小组件、打卡修复等沿用",
+                    "notes":  "1. 智慧树登录页改为手机适配布局（不再是电脑版界面）\n2. 智慧树新增「看待办 / 未完成作业」按钮，直达学生端待办\n3. 「打开在线学堂」优先跳知到 App，未安装用浏览器\n4. 修复待办入口白屏（改用已验证的入口地址）",
                     "force":  false,
-                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.25.0/ZhongnanGuanjia-windows-4.1.6.exe",
+                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.25.1/ZhongnanGuanjia-windows-4.1.6.exe",
                     "version":  "4.1.6",
                     "sha256":  "d90e25ed2f749cdfc6a11b3e5cd8267340d5ffe2f1f309e6a5d29add65f6a7ff"
                 },
     "android":  {
                     "force":  false,
-                    "versionName":  "4.25.0",
-                    "sha256":  "b91552c9120a66211b71ec27bfd92636abc83f6d056d093baf18bdf05f147197",
-                    "versionCode":  126,
-                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.25.0/ZhongnanGuanjia-android-4.25.0.apk",
-                    "notes":  "1. 新增「智慧树」：App 内登录（手机号+密码 / 微信），会话加密保存\n2. 登录后一键用浏览器打开在线学堂，可查看课程、作业与任务\n3. 学习通：任务点进度 + 按专题分组的章节清单 + 网页直达\n4. 畅课课件、校园动态小组件、打卡修复等沿用"
+                    "versionName":  "4.25.1",
+                    "sha256":  "4c533719ba8bbd3c8080e2c5ad41abdc75d2b005b66cc1064c47d1078add9e82",
+                    "versionCode":  127,
+                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.25.1/ZhongnanGuanjia-android-4.25.1.apk",
+                    "notes":  "1. 智慧树登录页改为手机适配布局（不再是电脑版界面）\n2. 智慧树新增「看待办 / 未完成作业」按钮，直达学生端待办\n3. 「打开在线学堂」优先跳知到 App，未安装用浏览器\n4. 修复待办入口白屏（改用已验证的入口地址）"
                 }
 }
