@@ -1,17 +1,17 @@
 {
     "windows":  {
-                    "notes":  "1. 智慧树登录页改为手机适配布局（不再是电脑版界面）\n2. 智慧树新增「看待办 / 未完成作业」按钮，直达学生端待办\n3. 「打开在线学堂」优先跳知到 App，未安装用浏览器\n4. 修复待办入口白屏（改用已验证的入口地址）",
+                    "notes":  "1. 大物实验成绩修复：显示每次实验总成绩 + 预习/操作/报告分项，与网站一致\n2. 新增学习任务提醒：每天 20:00 提醒检查未完成视频与作业\n3. 新增首页「学习任务」卡片：学习通进度 / 智慧树状态 / 畅课待办\n4. 智慧树：装知到 App 后直接跳转（修复安卓 11+ 包可见性）",
                     "force":  false,
-                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.25.1/ZhongnanGuanjia-windows-4.1.6.exe",
+                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.28.0/ZhongnanGuanjia-windows-4.1.6.exe",
                     "version":  "4.1.6",
                     "sha256":  "d90e25ed2f749cdfc6a11b3e5cd8267340d5ffe2f1f309e6a5d29add65f6a7ff"
                 },
     "android":  {
                     "force":  false,
-                    "versionName":  "4.25.1",
-                    "sha256":  "4c533719ba8bbd3c8080e2c5ad41abdc75d2b005b66cc1064c47d1078add9e82",
-                    "versionCode":  127,
-                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.25.1/ZhongnanGuanjia-android-4.25.1.apk",
-                    "notes":  "1. 智慧树登录页改为手机适配布局（不再是电脑版界面）\n2. 智慧树新增「看待办 / 未完成作业」按钮，直达学生端待办\n3. 「打开在线学堂」优先跳知到 App，未安装用浏览器\n4. 修复待办入口白屏（改用已验证的入口地址）"
+                    "versionName":  "4.28.0",
+                    "sha256":  "aa5ae50cd7c8ea05125d299e62592792d72690b31b4999b1a7f8522f64e5427b",
+                    "versionCode":  134,
+                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.28.0/ZhongnanGuanjia-android-4.28.0.apk",
+                    "notes":  "1. 大物实验成绩修复：显示每次实验总成绩 + 预习/操作/报告分项，与网站一致\n2. 新增学习任务提醒：每天 20:00 提醒检查未完成视频与作业\n3. 新增首页「学习任务」卡片：学习通进度 / 智慧树状态 / 畅课待办\n4. 智慧树：装知到 App 后直接跳转（修复安卓 11+ 包可见性）"
                 }
 }
