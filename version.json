@@ -1,17 +1,17 @@
 {
     "windows":  {
-                    "notes":  "1. 学习通：自动读取「我学的课」，展示任务点进度（例 51/61 · 83%）与按专题分组的章节清单\n2. 学习通新增「网页」按钮：一键进入学习通网页，可自行点「任务 / 作业」查看未完成项\n3. 学习通会话加密保存，重启免登录；章节数据本地缓存，断网可看\n4. 畅课课件下载、校园动态小组件、打卡修复等沿用",
+                    "notes":  "1. 新增「智慧树」：App 内登录（手机号+密码 / 微信），会话加密保存\n2. 登录后一键用浏览器打开在线学堂，可查看课程、作业与任务\n3. 学习通：任务点进度 + 按专题分组的章节清单 + 网页直达\n4. 畅课课件、校园动态小组件、打卡修复等沿用",
                     "force":  false,
-                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.24.0/ZhongnanGuanjia-windows-4.1.6.exe",
+                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.25.0/ZhongnanGuanjia-windows-4.1.6.exe",
                     "version":  "4.1.6",
                     "sha256":  "d90e25ed2f749cdfc6a11b3e5cd8267340d5ffe2f1f309e6a5d29add65f6a7ff"
                 },
     "android":  {
                     "force":  false,
-                    "versionName":  "4.24.0",
-                    "sha256":  "ef0cb1dab75987cf37c66f4f1f1908105b1ba670bf48468ba67f980c836339df",
-                    "versionCode":  125,
-                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.24.0/ZhongnanGuanjia-android-4.24.0.apk",
-                    "notes":  "1. 学习通：自动读取「我学的课」，展示任务点进度（例 51/61 · 83%）与按专题分组的章节清单\n2. 学习通新增「网页」按钮：一键进入学习通网页，可自行点「任务 / 作业」查看未完成项\n3. 学习通会话加密保存，重启免登录；章节数据本地缓存，断网可看\n4. 畅课课件下载、校园动态小组件、打卡修复等沿用"
+                    "versionName":  "4.25.0",
+                    "sha256":  "b91552c9120a66211b71ec27bfd92636abc83f6d056d093baf18bdf05f147197",
+                    "versionCode":  126,
+                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.25.0/ZhongnanGuanjia-android-4.25.0.apk",
+                    "notes":  "1. 新增「智慧树」：App 内登录（手机号+密码 / 微信），会话加密保存\n2. 登录后一键用浏览器打开在线学堂，可查看课程、作业与任务\n3. 学习通：任务点进度 + 按专题分组的章节清单 + 网页直达\n4. 畅课课件、校园动态小组件、打卡修复等沿用"
                 }
 }
