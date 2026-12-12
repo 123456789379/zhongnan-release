@@ -1,17 +1,17 @@
 {
-    "windows":  {
-                    "notes":  "1. 大物实验成绩修复：显示每次实验总成绩 + 预习/操作/报告分项，与网站一致\n2. 新增学习任务提醒：每天 20:00 提醒检查未完成视频与作业\n3. 新增首页「学习任务」卡片：学习通进度 / 智慧树状态 / 畅课待办\n4. 智慧树：装知到 App 后直接跳转（修复安卓 11+ 包可见性）",
-                    "force":  false,
-                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.28.0/ZhongnanGuanjia-windows-4.1.6.exe",
-                    "version":  "4.1.6",
-                    "sha256":  "d90e25ed2f749cdfc6a11b3e5cd8267340d5ffe2f1f309e6a5d29add65f6a7ff"
-                },
-    "android":  {
-                    "force":  false,
-                    "versionName":  "4.28.0",
-                    "sha256":  "aa5ae50cd7c8ea05125d299e62592792d72690b31b4999b1a7f8522f64e5427b",
-                    "versionCode":  134,
-                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.28.0/ZhongnanGuanjia-android-4.28.0.apk",
-                    "notes":  "1. 大物实验成绩修复：显示每次实验总成绩 + 预习/操作/报告分项，与网站一致\n2. 新增学习任务提醒：每天 20:00 提醒检查未完成视频与作业\n3. 新增首页「学习任务」卡片：学习通进度 / 智慧树状态 / 畅课待办\n4. 智慧树：装知到 App 后直接跳转（修复安卓 11+ 包可见性）"
-                }
+  "windows": {
+    "version": "4.9.6",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.28.0-win4.9.6/ZhongnanGuanjia-windows-4.9.6.exe",
+    "sha256": "541770e2ed2bf4fe7e6e8caad5c9c565f4c2edd2e52b1847d306c1460806345b",
+    "notes": "1. 移植手机版 4.9.6 核心功能：考试安排、畅课平台（课程与课件）、提醒事项与桌面通知、一键退出登录、图书馆网页登录\n2. 桌面 UI 视觉与 60fps 页面切换/侧栏折叠动效美化，修复设置页排版与图标显示\n3. 修复课表重启后丢失的问题（兼容历史已保存课表）",
+    "force": false
+  },
+  "android": {
+    "versionCode": 134,
+    "versionName": "4.28.0",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.28.0/ZhongnanGuanjia-android-4.28.0.apk",
+    "sha256": "aa5ae50cd7c8ea05125d299e62592792d72690b31b4999b1a7f8522f64e5427b",
+    "notes": "1. 大物实验成绩修复：显示每次实验总成绩 + 预习/操作/报告分项，与网站一致\n2. 新增学习任务提醒：每天 20:00 提醒检查未完成视频与作业\n3. 新增首页「学习任务」卡片：学习通进度 / 智慧树状态 / 畅课待办\n4. 智慧树：装知到 App 后直接跳转（修复安卓 11+ 包可见性）",
+    "force": false
+  }
 }
