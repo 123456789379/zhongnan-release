@@ -1,9 +1,9 @@
 {
   "windows": {
-    "version": "4.9.6",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.28.0-win4.9.6/ZhongnanGuanjia-windows-4.9.6.exe",
-    "sha256": "541770e2ed2bf4fe7e6e8caad5c9c565f4c2edd2e52b1847d306c1460806345b",
-    "notes": "1. 移植手机版 4.9.6 核心功能：考试安排、畅课平台（课程与课件）、提醒事项与桌面通知、一键退出登录、图书馆网页登录\n2. 桌面 UI 视觉与 60fps 页面切换/侧栏折叠动效美化，修复设置页排版与图标显示\n3. 修复课表重启后丢失的问题（兼容历史已保存课表）",
+    "version": "4.9.7",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.28.0-win4.9.7/ZhongnanGuanjia-windows-4.9.7.exe",
+    "sha256": "a5dbbe6be2a475561edbe6923a9c1bd75241dac9ff565a95a5035d53efa57def",
+    "notes": "1. 全新 Campus OS 现代桌面 UI/UX 重构：68px 紧凑侧栏、响应式自适应布局、彻底消除横向溢出\n2. 新增大物实验（课表/分项成绩/一键导入课表）、畅课课件独立视图、学习通与智慧树入口\n3. 修复校园邮箱与图书馆浏览器登录、空教室查询、以及课表自动定位本周与重启保存问题",
     "force": false
   },
   "android": {
