@@ -1,9 +1,9 @@
 {
     "windows":  {
-                    "version":  "4.9.9",
-                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.29.0-win4.9.9/ZhongnanGuanjia-windows-4.9.9.exe",
-                    "sha256":  "37cb77a1273ad813b8cf798b79c6c2c1cf4d160db58949ca9a6e655657980a03",
-                    "notes":  "1. 全新 Apple Liquid Glass 液态玻璃视觉升级（浅色冰蓝 / 深色蓝宝石双模式一键切换）\n2. 卡片、侧边栏、顶栏与输入框升级为半透明毛玻璃材质 + 白色高光描边 + Apple Blue 光泽主按钮\n3. 优化深色模式文字对比度与半透明滚动视口重绘，全分辨率零横向溢出\n4. 完整保留 AI 助手、7 模块一键同步、系统托盘常驻、单实例防多开与启动即检更新",
+                    "version":  "4.10.1",
+                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.29.0-win4.10.1/ZhongnanGuanjia-windows-4.10.1.exe",
+                    "sha256":  "0f3d8733b500acafa79085f4326c52951ed343c40ac59d78e932776df29a9826",
+                    "notes":  "1. 新增「iPhone 液态玻璃随身版」内置 Web 服务（1:1 对齐手机端 6 标签悬浮底栏、7 天周课表彩色网格、远程一键打卡/同步与 AI 助手）\n2. 自动识别局域网与 Tailscale 5G 远程固定地址，一键复制直达链接并支持 6 位安全口令保护\n3. 完整保留 Apple Liquid Glass 浅/深双模式桌面视觉、系统托盘常驻、单实例防多开与启动即检更新",
                     "force":  false
                 },
     "android":  {
