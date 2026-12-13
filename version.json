@@ -1,17 +1,17 @@
 {
-  "windows": {
-    "version": "4.9.8",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.28.0-win4.9.8/ZhongnanGuanjia-windows-4.9.8.exe",
-    "sha256": "877eb252494b1e2bda569a717bfb99a18d5240f2a971e823286dfd8542f87437",
-    "notes": "1. 新增 AI 校园助手（支持多国产大模型 + 自动注入课表/考试/作业/天气上下文）与长沙校区实时天气/带伞提醒\n2. 一键登录升级为 7 模块全量静默同步（含畅课静默自动登录、校园卡自动续期、课表校历与考试）\n3. 新增 Windows 系统托盘后台常驻（Unicode 菜单精准定位）、单实例防多开、可选开机自启\n4. 新增畅课课件按课程批量下载到本地、课表导出 .ics 日历文件、Ctrl+K/Ctrl+R 快捷键及启动即检一键自动更新",
-    "force": false
-  },
-  "android": {
-    "versionCode": 134,
-    "versionName": "4.28.0",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.28.0/ZhongnanGuanjia-android-4.28.0.apk",
-    "sha256": "aa5ae50cd7c8ea05125d299e62592792d72690b31b4999b1a7f8522f64e5427b",
-    "notes": "1. 大物实验成绩修复：显示每次实验总成绩 + 预习/操作/报告分项，与网站一致\n2. 新增学习任务提醒：每天 20:00 提醒检查未完成视频与作业\n3. 新增首页「学习任务」卡片：学习通进度 / 智慧树状态 / 畅课待办\n4. 智慧树：装知到 App 后直接跳转（修复安卓 11+ 包可见性）",
-    "force": false
-  }
+    "windows":  {
+                    "version":  "4.9.9",
+                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.29.0-win4.9.9/ZhongnanGuanjia-windows-4.9.9.exe",
+                    "sha256":  "37cb77a1273ad813b8cf798b79c6c2c1cf4d160db58949ca9a6e655657980a03",
+                    "notes":  "1. 全新 Apple Liquid Glass 液态玻璃视觉升级（浅色冰蓝 / 深色蓝宝石双模式一键切换）\n2. 卡片、侧边栏、顶栏与输入框升级为半透明毛玻璃材质 + 白色高光描边 + Apple Blue 光泽主按钮\n3. 优化深色模式文字对比度与半透明滚动视口重绘，全分辨率零横向溢出\n4. 完整保留 AI 助手、7 模块一键同步、系统托盘常驻、单实例防多开与启动即检更新",
+                    "force":  false
+                },
+    "android":  {
+                    "versionCode":  135,
+                    "versionName":  "4.29.0",
+                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.29.0-win4.9.9/ZhongnanGuanjia-android-4.29.0.apk",
+                    "sha256":  "aee98f3471b14632d03242e58c5ec01d2c0f22f130c51134385fdc06685a48e3",
+                    "notes":  "1. 全新 Apple Liquid Glass 苹果液态玻璃风格（浅色通透冰蓝 + 深色蓝宝石双模式）\n2. 底部导航升级为悬浮毛玻璃胶囊 + 蓝光折射药丸，25 个页面统一液态环境光画布\n3. 全局卡片、今日课主视觉卡、按钮与 AI 气泡全面升级为高光毛玻璃质感\n4. 启动即静默检查更新（移除 24 小时冷却限制），新版发布后打开即可第一时间收到提示",
+                    "force":  false
+                }
 }
