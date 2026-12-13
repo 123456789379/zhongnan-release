@@ -1,9 +1,9 @@
 {
   "windows": {
-    "version": "4.9.7",
-    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.28.0-win4.9.7/ZhongnanGuanjia-windows-4.9.7.exe",
-    "sha256": "a5dbbe6be2a475561edbe6923a9c1bd75241dac9ff565a95a5035d53efa57def",
-    "notes": "1. 全新 Campus OS 现代桌面 UI/UX 重构：68px 紧凑侧栏、响应式自适应布局、彻底消除横向溢出\n2. 新增大物实验（课表/分项成绩/一键导入课表）、畅课课件独立视图、学习通与智慧树入口\n3. 修复校园邮箱与图书馆浏览器登录、空教室查询、以及课表自动定位本周与重启保存问题",
+    "version": "4.9.8",
+    "url": "https://github.com/123456789379/zhongnan-release/releases/download/v4.28.0-win4.9.8/ZhongnanGuanjia-windows-4.9.8.exe",
+    "sha256": "877eb252494b1e2bda569a717bfb99a18d5240f2a971e823286dfd8542f87437",
+    "notes": "1. 新增 AI 校园助手（支持多国产大模型 + 自动注入课表/考试/作业/天气上下文）与长沙校区实时天气/带伞提醒\n2. 一键登录升级为 7 模块全量静默同步（含畅课静默自动登录、校园卡自动续期、课表校历与考试）\n3. 新增 Windows 系统托盘后台常驻（Unicode 菜单精准定位）、单实例防多开、可选开机自启\n4. 新增畅课课件按课程批量下载到本地、课表导出 .ics 日历文件、Ctrl+K/Ctrl+R 快捷键及启动即检一键自动更新",
     "force": false
   },
   "android": {
