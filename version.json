@@ -1,9 +1,9 @@
 {
     "windows":  {
-                    "version":  "4.10.1",
-                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.29.0-win4.10.1/ZhongnanGuanjia-windows-4.10.1.exe",
-                    "sha256":  "0f3d8733b500acafa79085f4326c52951ed343c40ac59d78e932776df29a9826",
-                    "notes":  "1. 新增「iPhone 液态玻璃随身版」内置 Web 服务（1:1 对齐手机端 6 标签悬浮底栏、7 天周课表彩色网格、远程一键打卡/同步与 AI 助手）\n2. 自动识别局域网与 Tailscale 5G 远程固定地址，一键复制直达链接并支持 6 位安全口令保护\n3. 完整保留 Apple Liquid Glass 浅/深双模式桌面视觉、系统托盘常驻、单实例防多开与启动即检更新",
+                    "version":  "4.10.3",
+                    "url":  "https://github.com/123456789379/zhongnan-release/releases/download/v4.29.0-win4.10.3/ZhongnanGuanjia-windows-4.10.3.exe",
+                    "sha256":  "1eab9b3e3f143131fc23fca763244c06dffd2bd6dfafec4f6d08c96baa8b95e9",
+                    "notes":  "1. iPhone 随身版支持点课表空白格直接加课（自动定位星期与节次），支持编辑/删除课程并实时同步回电脑端\n2. 修复冲突课程重叠覆盖问题：多门重叠课程自动并排分列显示并带冲突提示角标\n3. 完整保留 iPhone 液态玻璃 6 标签界面、Tailscale 5G 远程固定地址识别与 Apple Liquid Glass 双模式桌面",
                     "force":  false
                 },
     "android":  {
